@@ -1,0 +1,6 @@
+{
+  "appId": "com.bizbill.app",
+  "appName": "BizBill",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
